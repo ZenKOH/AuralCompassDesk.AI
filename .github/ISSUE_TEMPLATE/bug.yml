@@ -1,0 +1,31 @@
+name: Desktop bug
+description: Report a reproducible application, audio or data issue.
+title: "fix: "
+labels: [bug]
+body:
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and audio device
+      placeholder: macOS 26, Bluetooth stereo headphones
+    validations:
+      required: true
+  - type: dropdown
+    id: integrity
+    attributes:
+      label: Could this affect safety, stereo delivery or saved results?
+      options: ["Yes", "No", "Unsure"]
+    validations:
+      required: true
